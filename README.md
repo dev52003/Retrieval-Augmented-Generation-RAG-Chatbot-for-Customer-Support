@@ -39,8 +39,8 @@ The application follows a classic Retrieval-Augmented Generation workflow:
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repository-url>
-    cd <your-repository-name>
+    git clone https://github.com/dev52003/Retrieval-Augmented-Generation-RAG-Chatbot-for-Customer-Support.git
+    cd Retrieval-Augmented-Generation-RAG-Chatbot-for-Customer-Support
     ```
 
 2.  **Create a virtual environment (recommended):**
